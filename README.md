@@ -80,7 +80,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xinitkey&theme=tokyo-night&hide_border=true&cb=1" width="90%" />
+  <img src="https://raw.githubusercontent.com/xinitkey/github-stats/refs/heads/main/dist/activity-dark.svg#gh-dark-mode-only" width="90%" />
+  <img src="https://raw.githubusercontent.com/xinitkey/github-stats/refs/heads/main/dist/activity-light.svg#gh-light-mode-only" width="90%" />
 </p>
 
 ---
